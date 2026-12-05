@@ -66,7 +66,7 @@ function WebsitePreview() {
 
             <div className="hidden gap-4 text-[8px] text-[#51606E] sm:flex">
               <span>About</span>
-              <span>Research</span>
+              <span>CV</span>
               <span>Publications</span>
               <span>Contact</span>
             </div>
